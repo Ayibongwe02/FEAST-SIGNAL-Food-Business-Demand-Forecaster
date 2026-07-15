@@ -1,0 +1,10 @@
+services:
+  menu-signal:
+    build: .
+    image: menu-signal-dashboard:latest
+    container_name: menu-signal-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+    restart: unless-stopped

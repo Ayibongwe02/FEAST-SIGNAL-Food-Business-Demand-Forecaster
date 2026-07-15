@@ -1,0 +1,193 @@
+delivery_date,day_of_week,week_number,meal_name,unit_price_rand,portions_ordered,portions_prepped,portions_wasted,promo_active
+2026-03-24,Tuesday,1,Chicken Curry & Rice,85.0,24,26,2,0
+2026-03-24,Tuesday,1,Beef Stew & Pap,90.0,22,25,3,0
+2026-03-24,Tuesday,1,Grilled Chicken & Salad,80.0,11,13,2,0
+2026-03-24,Tuesday,1,Bunny Chow (Lamb),95.0,17,19,2,0
+2026-03-24,Tuesday,1,Vegetable Biryani,75.0,12,13,1,0
+2026-03-24,Tuesday,1,Mac 'n Cheese Bake,65.0,16,18,2,0
+2026-03-27,Friday,1,Chicken Curry & Rice,85.0,25,28,3,0
+2026-03-27,Friday,1,Beef Stew & Pap,90.0,23,25,2,0
+2026-03-27,Friday,1,Grilled Chicken & Salad,80.0,17,18,1,0
+2026-03-27,Friday,1,Bunny Chow (Lamb),95.0,21,23,2,0
+2026-03-27,Friday,1,Vegetable Biryani,75.0,13,14,1,0
+2026-03-27,Friday,1,Mac 'n Cheese Bake,65.0,18,21,3,0
+2026-03-31,Tuesday,2,Chicken Curry & Rice,85.0,22,24,2,0
+2026-03-31,Tuesday,2,Beef Stew & Pap,90.0,22,23,1,0
+2026-03-31,Tuesday,2,Grilled Chicken & Salad,80.0,16,18,2,0
+2026-03-31,Tuesday,2,Bunny Chow (Lamb),95.0,22,25,3,0
+2026-03-31,Tuesday,2,Vegetable Biryani,75.0,11,12,1,0
+2026-03-31,Tuesday,2,Mac 'n Cheese Bake,65.0,15,16,1,0
+2026-04-03,Friday,2,Chicken Curry & Rice,85.0,25,27,2,0
+2026-04-03,Friday,2,Beef Stew & Pap,90.0,19,21,2,0
+2026-04-03,Friday,2,Grilled Chicken & Salad,80.0,18,20,2,0
+2026-04-03,Friday,2,Bunny Chow (Lamb),95.0,16,17,1,0
+2026-04-03,Friday,2,Vegetable Biryani,75.0,12,14,2,0
+2026-04-03,Friday,2,Mac 'n Cheese Bake,65.0,16,17,1,0
+2026-04-07,Tuesday,3,Chicken Curry & Rice,85.0,27,29,2,0
+2026-04-07,Tuesday,3,Beef Stew & Pap,90.0,23,24,1,0
+2026-04-07,Tuesday,3,Grilled Chicken & Salad,80.0,16,18,2,0
+2026-04-07,Tuesday,3,Bunny Chow (Lamb),95.0,14,16,2,0
+2026-04-07,Tuesday,3,Vegetable Biryani,75.0,12,13,1,0
+2026-04-07,Tuesday,3,Mac 'n Cheese Bake,65.0,14,15,1,0
+2026-04-10,Friday,3,Chicken Curry & Rice,85.0,23,25,2,0
+2026-04-10,Friday,3,Beef Stew & Pap,90.0,17,19,2,0
+2026-04-10,Friday,3,Grilled Chicken & Salad,80.0,17,19,2,0
+2026-04-10,Friday,3,Bunny Chow (Lamb),95.0,21,23,2,0
+2026-04-10,Friday,3,Vegetable Biryani,75.0,13,14,1,0
+2026-04-10,Friday,3,Mac 'n Cheese Bake,65.0,18,20,2,0
+2026-04-14,Tuesday,4,Chicken Curry & Rice,85.0,24,26,2,1
+2026-04-14,Tuesday,4,Beef Stew & Pap,90.0,22,24,2,1
+2026-04-14,Tuesday,4,Grilled Chicken & Salad,80.0,20,22,2,1
+2026-04-14,Tuesday,4,Bunny Chow (Lamb),95.0,21,24,3,1
+2026-04-14,Tuesday,4,Vegetable Biryani,75.0,17,19,2,1
+2026-04-14,Tuesday,4,Mac 'n Cheese Bake,65.0,19,20,1,1
+2026-04-17,Friday,4,Chicken Curry & Rice,85.0,30,32,2,1
+2026-04-17,Friday,4,Beef Stew & Pap,90.0,23,25,2,1
+2026-04-17,Friday,4,Grilled Chicken & Salad,80.0,19,21,2,1
+2026-04-17,Friday,4,Bunny Chow (Lamb),95.0,25,28,3,1
+2026-04-17,Friday,4,Vegetable Biryani,75.0,18,20,2,1
+2026-04-17,Friday,4,Mac 'n Cheese Bake,65.0,18,20,2,1
+2026-04-21,Tuesday,5,Chicken Curry & Rice,85.0,19,20,1,0
+2026-04-21,Tuesday,5,Beef Stew & Pap,90.0,17,19,2,0
+2026-04-21,Tuesday,5,Grilled Chicken & Salad,80.0,17,19,2,0
+2026-04-21,Tuesday,5,Bunny Chow (Lamb),95.0,17,19,2,0
+2026-04-21,Tuesday,5,Vegetable Biryani,75.0,12,13,1,0
+2026-04-21,Tuesday,5,Mac 'n Cheese Bake,65.0,13,14,1,0
+2026-04-24,Friday,5,Chicken Curry & Rice,85.0,23,26,3,0
+2026-04-24,Friday,5,Beef Stew & Pap,90.0,26,28,2,0
+2026-04-24,Friday,5,Grilled Chicken & Salad,80.0,18,20,2,0
+2026-04-24,Friday,5,Bunny Chow (Lamb),95.0,18,20,2,0
+2026-04-24,Friday,5,Vegetable Biryani,75.0,14,16,2,0
+2026-04-24,Friday,5,Mac 'n Cheese Bake,65.0,17,19,2,0
+2026-04-28,Tuesday,6,Chicken Curry & Rice,85.0,31,35,4,0
+2026-04-28,Tuesday,6,Beef Stew & Pap,90.0,19,21,2,0
+2026-04-28,Tuesday,6,Grilled Chicken & Salad,80.0,17,19,2,0
+2026-04-28,Tuesday,6,Bunny Chow (Lamb),95.0,21,22,1,0
+2026-04-28,Tuesday,6,Vegetable Biryani,75.0,16,18,2,0
+2026-04-28,Tuesday,6,Mac 'n Cheese Bake,65.0,14,16,2,0
+2026-05-01,Friday,6,Chicken Curry & Rice,85.0,26,28,2,0
+2026-05-01,Friday,6,Beef Stew & Pap,90.0,26,27,1,0
+2026-05-01,Friday,6,Grilled Chicken & Salad,80.0,14,15,1,0
+2026-05-01,Friday,6,Bunny Chow (Lamb),95.0,21,22,1,0
+2026-05-01,Friday,6,Vegetable Biryani,75.0,18,20,2,0
+2026-05-01,Friday,6,Mac 'n Cheese Bake,65.0,17,19,2,0
+2026-05-05,Tuesday,7,Chicken Curry & Rice,85.0,18,19,1,0
+2026-05-05,Tuesday,7,Beef Stew & Pap,90.0,20,22,2,0
+2026-05-05,Tuesday,7,Grilled Chicken & Salad,80.0,15,16,1,0
+2026-05-05,Tuesday,7,Bunny Chow (Lamb),95.0,22,25,3,0
+2026-05-05,Tuesday,7,Vegetable Biryani,75.0,13,14,1,0
+2026-05-05,Tuesday,7,Mac 'n Cheese Bake,65.0,12,13,1,0
+2026-05-08,Friday,7,Chicken Curry & Rice,85.0,27,30,3,0
+2026-05-08,Friday,7,Beef Stew & Pap,90.0,24,25,1,0
+2026-05-08,Friday,7,Grilled Chicken & Salad,80.0,17,18,1,0
+2026-05-08,Friday,7,Bunny Chow (Lamb),95.0,18,20,2,0
+2026-05-08,Friday,7,Vegetable Biryani,75.0,19,22,3,0
+2026-05-08,Friday,7,Mac 'n Cheese Bake,65.0,19,21,2,0
+2026-05-12,Tuesday,8,Chicken Curry & Rice,85.0,29,31,2,0
+2026-05-12,Tuesday,8,Beef Stew & Pap,90.0,22,24,2,0
+2026-05-12,Tuesday,8,Grilled Chicken & Salad,80.0,15,16,1,0
+2026-05-12,Tuesday,8,Bunny Chow (Lamb),95.0,18,20,2,0
+2026-05-12,Tuesday,8,Vegetable Biryani,75.0,11,13,2,0
+2026-05-12,Tuesday,8,Mac 'n Cheese Bake,65.0,19,22,3,0
+2026-05-15,Friday,8,Chicken Curry & Rice,85.0,28,31,3,0
+2026-05-15,Friday,8,Beef Stew & Pap,90.0,29,33,4,0
+2026-05-15,Friday,8,Grilled Chicken & Salad,80.0,17,18,1,0
+2026-05-15,Friday,8,Bunny Chow (Lamb),95.0,22,25,3,0
+2026-05-15,Friday,8,Vegetable Biryani,75.0,15,17,2,0
+2026-05-15,Friday,8,Mac 'n Cheese Bake,65.0,14,15,1,0
+2026-05-19,Tuesday,9,Chicken Curry & Rice,85.0,33,35,2,0
+2026-05-19,Tuesday,9,Beef Stew & Pap,90.0,22,24,2,0
+2026-05-19,Tuesday,9,Grilled Chicken & Salad,80.0,15,16,1,0
+2026-05-19,Tuesday,9,Bunny Chow (Lamb),95.0,21,24,3,0
+2026-05-19,Tuesday,9,Vegetable Biryani,75.0,14,15,1,0
+2026-05-19,Tuesday,9,Mac 'n Cheese Bake,65.0,17,18,1,0
+2026-05-22,Friday,9,Chicken Curry & Rice,85.0,29,32,3,0
+2026-05-22,Friday,9,Beef Stew & Pap,90.0,18,20,2,0
+2026-05-22,Friday,9,Grilled Chicken & Salad,80.0,16,18,2,0
+2026-05-22,Friday,9,Bunny Chow (Lamb),95.0,18,20,2,0
+2026-05-22,Friday,9,Vegetable Biryani,75.0,17,19,2,0
+2026-05-22,Friday,9,Mac 'n Cheese Bake,65.0,17,18,1,0
+2026-05-26,Tuesday,10,Chicken Curry & Rice,85.0,35,38,3,1
+2026-05-26,Tuesday,10,Beef Stew & Pap,90.0,27,30,3,1
+2026-05-26,Tuesday,10,Grilled Chicken & Salad,80.0,23,26,3,1
+2026-05-26,Tuesday,10,Bunny Chow (Lamb),95.0,24,27,3,1
+2026-05-26,Tuesday,10,Vegetable Biryani,75.0,16,18,2,1
+2026-05-26,Tuesday,10,Mac 'n Cheese Bake,65.0,20,21,1,1
+2026-05-29,Friday,10,Chicken Curry & Rice,85.0,36,39,3,1
+2026-05-29,Friday,10,Beef Stew & Pap,90.0,41,45,4,1
+2026-05-29,Friday,10,Grilled Chicken & Salad,80.0,20,23,3,1
+2026-05-29,Friday,10,Bunny Chow (Lamb),95.0,21,24,3,1
+2026-05-29,Friday,10,Vegetable Biryani,75.0,19,20,1,1
+2026-05-29,Friday,10,Mac 'n Cheese Bake,65.0,19,21,2,1
+2026-06-02,Tuesday,11,Chicken Curry & Rice,85.0,21,23,2,0
+2026-06-02,Tuesday,11,Beef Stew & Pap,90.0,23,26,3,0
+2026-06-02,Tuesday,11,Grilled Chicken & Salad,80.0,22,24,2,0
+2026-06-02,Tuesday,11,Bunny Chow (Lamb),95.0,20,22,2,0
+2026-06-02,Tuesday,11,Vegetable Biryani,75.0,10,11,1,0
+2026-06-02,Tuesday,11,Mac 'n Cheese Bake,65.0,24,26,2,0
+2026-06-05,Friday,11,Chicken Curry & Rice,85.0,28,32,4,0
+2026-06-05,Friday,11,Beef Stew & Pap,90.0,40,42,2,0
+2026-06-05,Friday,11,Grilled Chicken & Salad,80.0,17,18,1,0
+2026-06-05,Friday,11,Bunny Chow (Lamb),95.0,30,32,2,0
+2026-06-05,Friday,11,Vegetable Biryani,75.0,14,16,2,0
+2026-06-05,Friday,11,Mac 'n Cheese Bake,65.0,21,23,2,0
+2026-06-09,Tuesday,12,Chicken Curry & Rice,85.0,30,32,2,0
+2026-06-09,Tuesday,12,Beef Stew & Pap,90.0,26,27,1,0
+2026-06-09,Tuesday,12,Grilled Chicken & Salad,80.0,18,19,1,0
+2026-06-09,Tuesday,12,Bunny Chow (Lamb),95.0,24,27,3,0
+2026-06-09,Tuesday,12,Vegetable Biryani,75.0,14,15,1,0
+2026-06-09,Tuesday,12,Mac 'n Cheese Bake,65.0,19,22,3,0
+2026-06-12,Friday,12,Chicken Curry & Rice,85.0,30,32,2,0
+2026-06-12,Friday,12,Beef Stew & Pap,90.0,29,31,2,0
+2026-06-12,Friday,12,Grilled Chicken & Salad,80.0,22,24,2,0
+2026-06-12,Friday,12,Bunny Chow (Lamb),95.0,22,24,2,0
+2026-06-12,Friday,12,Vegetable Biryani,75.0,15,16,1,0
+2026-06-12,Friday,12,Mac 'n Cheese Bake,65.0,24,25,1,0
+2026-06-16,Tuesday,13,Chicken Curry & Rice,85.0,33,35,2,0
+2026-06-16,Tuesday,13,Beef Stew & Pap,90.0,31,35,4,0
+2026-06-16,Tuesday,13,Grilled Chicken & Salad,80.0,15,17,2,0
+2026-06-16,Tuesday,13,Bunny Chow (Lamb),95.0,24,27,3,0
+2026-06-16,Tuesday,13,Vegetable Biryani,75.0,13,14,1,0
+2026-06-16,Tuesday,13,Mac 'n Cheese Bake,65.0,18,20,2,0
+2026-06-19,Friday,13,Chicken Curry & Rice,85.0,41,45,4,0
+2026-06-19,Friday,13,Beef Stew & Pap,90.0,28,31,3,0
+2026-06-19,Friday,13,Grilled Chicken & Salad,80.0,19,20,1,0
+2026-06-19,Friday,13,Bunny Chow (Lamb),95.0,19,21,2,0
+2026-06-19,Friday,13,Vegetable Biryani,75.0,19,21,2,0
+2026-06-19,Friday,13,Mac 'n Cheese Bake,65.0,23,25,2,0
+2026-06-23,Tuesday,14,Chicken Curry & Rice,85.0,38,43,5,1
+2026-06-23,Tuesday,14,Beef Stew & Pap,90.0,32,37,5,1
+2026-06-23,Tuesday,14,Grilled Chicken & Salad,80.0,23,25,2,1
+2026-06-23,Tuesday,14,Bunny Chow (Lamb),95.0,33,36,3,1
+2026-06-23,Tuesday,14,Vegetable Biryani,75.0,21,23,2,1
+2026-06-23,Tuesday,14,Mac 'n Cheese Bake,65.0,26,29,3,1
+2026-06-26,Friday,14,Chicken Curry & Rice,85.0,42,45,3,1
+2026-06-26,Friday,14,Beef Stew & Pap,90.0,41,44,3,1
+2026-06-26,Friday,14,Grilled Chicken & Salad,80.0,26,30,4,1
+2026-06-26,Friday,14,Bunny Chow (Lamb),95.0,31,34,3,1
+2026-06-26,Friday,14,Vegetable Biryani,75.0,20,22,2,1
+2026-06-26,Friday,14,Mac 'n Cheese Bake,65.0,28,32,4,1
+2026-06-30,Tuesday,15,Chicken Curry & Rice,85.0,32,37,5,0
+2026-06-30,Tuesday,15,Beef Stew & Pap,90.0,26,29,3,0
+2026-06-30,Tuesday,15,Grilled Chicken & Salad,80.0,19,21,2,0
+2026-06-30,Tuesday,15,Bunny Chow (Lamb),95.0,20,22,2,0
+2026-06-30,Tuesday,15,Vegetable Biryani,75.0,12,13,1,0
+2026-06-30,Tuesday,15,Mac 'n Cheese Bake,65.0,20,22,2,0
+2026-07-03,Friday,15,Chicken Curry & Rice,85.0,38,42,4,0
+2026-07-03,Friday,15,Beef Stew & Pap,90.0,32,36,4,0
+2026-07-03,Friday,15,Grilled Chicken & Salad,80.0,20,22,2,0
+2026-07-03,Friday,15,Bunny Chow (Lamb),95.0,18,21,3,0
+2026-07-03,Friday,15,Vegetable Biryani,75.0,17,18,1,0
+2026-07-03,Friday,15,Mac 'n Cheese Bake,65.0,26,29,3,0
+2026-07-07,Tuesday,16,Chicken Curry & Rice,85.0,37,42,5,0
+2026-07-07,Tuesday,16,Beef Stew & Pap,90.0,32,35,3,0
+2026-07-07,Tuesday,16,Grilled Chicken & Salad,80.0,19,21,2,0
+2026-07-07,Tuesday,16,Bunny Chow (Lamb),95.0,25,27,2,0
+2026-07-07,Tuesday,16,Vegetable Biryani,75.0,14,15,1,0
+2026-07-07,Tuesday,16,Mac 'n Cheese Bake,65.0,21,24,3,0
+2026-07-10,Friday,16,Chicken Curry & Rice,85.0,30,33,3,0
+2026-07-10,Friday,16,Beef Stew & Pap,90.0,37,41,4,0
+2026-07-10,Friday,16,Grilled Chicken & Salad,80.0,17,19,2,0
+2026-07-10,Friday,16,Bunny Chow (Lamb),95.0,29,32,3,0
+2026-07-10,Friday,16,Vegetable Biryani,75.0,19,21,2,0
+2026-07-10,Friday,16,Mac 'n Cheese Bake,65.0,24,25,1,0
