@@ -119,7 +119,7 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="ms-header"><h1 style="margin-bottom:0">🍲 MENU SIGNAL</h1>'
+    '<div class="ms-header"><h1 style="margin-bottom:0"># MENU SIGNAL</h1>'
     '<span class="ms-pulse-wrap"><span class="ms-pulse"></span>'
     '<span class="ms-live-label">live models</span></span></div>',
     unsafe_allow_html=True,
@@ -128,11 +128,11 @@ st.subheader("Weekly Demand, Posting Time & Revenue Forecaster")
 st.caption("Three models trained live on this business's own order and Instagram data — not static averages.")
 st.markdown(
     '<div class="ms-legend">'
-    '<div class="ms-chip" style="--chip-color:#FF6B4A"><div class="ms-chip-name">📦 Demand Forecast</div>'
+    '<div class="ms-chip" style="--chip-color:#FF6B4A"><div class="ms-chip-name"># Demand Forecast</div>'
     '<div class="ms-chip-desc">How many portions of each meal to prep next week.</div></div>'
-    '<div class="ms-chip" style="--chip-color:#F2B84B"><div class="ms-chip-name">📱 Best Posting Time</div>'
+    '<div class="ms-chip" style="--chip-color:#F2B84B"><div class="ms-chip-name"># Best Posting Time</div>'
     '<div class="ms-chip-desc">Which day + time slot historically drives the most orders.</div></div>'
-    '<div class="ms-chip" style="--chip-color:#7CB86B"><div class="ms-chip-name">💰 Revenue Forecast</div>'
+    '<div class="ms-chip" style="--chip-color:#7CB86B"><div class="ms-chip-name"># Revenue Forecast</div>'
     '<div class="ms-chip-desc">4-week rolling prediction to plan ingredient spend.</div></div>'
     '</div>',
     unsafe_allow_html=True,
